@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BossMelee
+  m_Controller: {fileID: 9100000, guid: 39c2c3f826388ed4590200b377a19811, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 73e523c9f83f7514592d0f96d2c26d67, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 931d361e2963a994f8a8dd6d51af3458, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 59d07ac3ded26ef4190eb2f038ef5d2c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 3388d1847c06bf0458cb6a88853e052d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 41eb84b5ea0c13b4384ead9f37ce4b8d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9904f0cb830f9c748ac6090aae1c2560, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 64c98a706f4959247a1484c8f9e5ed03, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 64c98a706f4959247a1484c8f9e5ed03, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 662b6bc739182284a9cfa00bd3b486a2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 662b6bc739182284a9cfa00bd3b486a2, type: 2}

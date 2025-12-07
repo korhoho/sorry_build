@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &114203291801345616
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1203748675036056967, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_SortingLayer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1203748675036056967, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -48791303
+      objectReference: {fileID: 0}
+    - target: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_Name
+      value: Enemy Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.99991137
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0133180935
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -1.526
+      objectReference: {fileID: 0}
+    - target: {fileID: 8329432613913852090, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3518962484579278421}
+    - targetCorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5300604450616441560}
+    - targetCorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7169414918435630702}
+    - targetCorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2394386264440611162}
+    - targetCorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1144806187336100389}
+  m_SourcePrefab: {fileID: 100100000, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+--- !u!1 &6454831538612987746 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6341508476199254322, guid: b37ebb06ebb06415398e2c169784f2e9, type: 3}
+  m_PrefabInstance: {fileID: 114203291801345616}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3518962484579278421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6454831538612987746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3a27a700ba5ed4e9e8a1d065058cd7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterMovement
+  moveSpeed: 3
+  nextWaypointDistance: 1
+--- !u!114 &5300604450616441560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6454831538612987746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bab8e3d733cf7346a171b0b10ba1d86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
+  attackRange: 1.5
+  attackCooldown: 2
+  attackDuration: 0.5
+  attackDamage: 1
+--- !u!114 &7169414918435630702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6454831538612987746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1cb94c787e5c79429e454acd4816996, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Monster
+  scoreValue: 10
+  attackDamage: 1
+--- !u!50 &2394386264440611162
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6454831538612987746}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!114 &1144806187336100389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6454831538612987746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 373b52eb9bf8c40f785bb6947a1aee66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AstarPathfindingProject::Pathfinding.Seeker
+  version: 1
+  drawGizmos: 1
+  detailedGizmos: 0
+  startEndModifier:
+    addPoints: 0
+    exactStartPoint: 3
+    exactEndPoint: 3
+    useRaycasting: 0
+    mask:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    useGraphRaycasting: 0
+  traversableTags: -1
+  tagPenalties: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  graphMask:
+    value: -1
